@@ -1,0 +1,53 @@
+{
+  "name": "tabletennisapi",
+  "version": "1.0.0",
+  "description": "JavaScript and TypeScript client for the Table Tennis API: table tennis results, game scores, live scores, points, draws, world rankings, players and head to head.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "table tennis",
+    "table tennis api",
+    "ping pong",
+    "table tennis live scores",
+    "table tennis results",
+    "world rankings",
+    "setka cup",
+    "tt cup",
+    "czech liga pro",
+    "sports api",
+    "sports data",
+    "api client",
+    "sdk",
+    "typescript"
+  ],
+  "homepage": "https://tabletennisapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Table-Tennis-API/javascript-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Table-Tennis-API/javascript-sdk/issues"
+  },
+  "author": "Table Tennis API (https://tabletennisapi.com)",
+  "license": "MIT",
+  "sideEffects": false
+}
